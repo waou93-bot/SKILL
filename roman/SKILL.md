@@ -1,7 +1,8 @@
 ---
 name: roman
 description: Créer, continuer, corriger, réécrire, optimiser ou auditer un roman jeunesse destiné aux enfants de 6 à 10 ans. Utiliser ce skill dès qu'une demande porte sur une histoire longue, un chapitre, un synopsis, une bible narrative, des personnages, un univers ou un diagnostic de texte pour cette tranche d'âge, même si le mot « roman » n'est pas employé. Il adapte la langue aux niveaux 6–7 ans, 8–9 ans ou 10 ans et contrôle la cohérence, la sécurité émotionnelle, le rythme et la pédagogie implicite.
-compatibility: Fonctionne avec les outils de fichiers usuels. Utiliser aussi le skill no-slop lorsqu'il est disponible.
+metadata:
+  compatibility: "Fonctionne avec les outils de fichiers usuels. Utiliser aussi le skill no-slop lorsqu'il est disponible."
 ---
 
 # Roman

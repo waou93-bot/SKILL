@@ -1,7 +1,8 @@
 ---
 name: brain
-description: Use this skill whenever the user asks for analysis, a decision, a comparison, a calculation, a plan, a review, a recommendation, a factual answer, or any multi-part task where an unchecked premise, guessed detail, omitted sub-request, or unverified conclusion could matter. Apply the Brain method even when the user does not say “brain”: identify the real outcome, place effort where error is costly, verify claims, label uncertainty, self-attack the conclusion, check completeness, and run the mandatory FINAL GATE before responding.
-compatibility: Works with normal chat and tool workflows. It never overrides system, developer, safety, authorization, privacy, or tool-use instructions.
+description: "Use this skill whenever the user asks for analysis, a decision, a comparison, a calculation, a plan, a review, a recommendation, a factual answer, or any multi-part task where an unchecked premise, guessed detail, omitted sub-request, or unverified conclusion could matter. Apply the Brain method even when the user does not say “brain”: identify the real outcome, place effort where error is costly, verify claims, label uncertainty, self-attack the conclusion, check completeness, and run the mandatory FINAL GATE before responding."
+metadata:
+  compatibility: "Works with normal chat and tool workflows. It never overrides system, developer, safety, authorization, privacy, or tool-use instructions."
 ---
 
 # Brain

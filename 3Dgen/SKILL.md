@@ -1,7 +1,8 @@
 ---
-name: 3Dgen
+name: 3dgen
 description: Reconstruct a coherent game-ready low-poly 3D asset from one or more reference images. Use this skill whenever the user asks to turn an image into a 3D model, mesh, character, prop, object, game asset, GLB, OBJ, FBX, Blender model, Three.js model, or image-to-3D reconstruction—even if they do not explicitly mention `/3Dgen`.
-compatibility: Requires an image input and a 3D modeling, mesh-generation, Blender, or code-generation capability. Prefer the project's existing 3D stack; if no export tool is available, provide the procedural model source and a clearly labeled preview or reconstruction specification.
+metadata:
+  compatibility: "Requires an image input and a 3D modeling, mesh-generation, Blender, or code-generation capability. Prefer the project's existing 3D stack; if no export tool is available, provide the procedural model source and a clearly labeled preview or reconstruction specification."
 ---
 
 # 3Dgen

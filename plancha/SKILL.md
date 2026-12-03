@@ -1,7 +1,8 @@
 ---
 name: plancha
 description: Crée des planches techniques visuelles cohérentes pour personnages, décors, objets, armes, véhicules, créatures, costumes et images de référence. Utilise ce skill quand l'utilisateur dit « plancha », « planche technique », « fiche de référence », « character sheet », « turnaround », « model sheet » ou demande de préparer un visuel réutilisable pour une BD, un manga, un jeu, de la 3D ou du concept art. Le skill pose seulement les questions manquantes au départ, puis produit le pack complet sans validation intermédiaire.
-compatibility: Requiert idéalement un outil de génération ou d'édition d'images, des outils de fichiers et de composition PDF. Les méthodes brain et newpro doivent être disponibles ou être appliquées localement. Sans génération d'images, produire la spécification, les prompts, la maquette et signaler honnêtement les éléments non illustrés.
+metadata:
+  compatibility: "Requiert idéalement un outil de génération ou d'édition d'images, des outils de fichiers et de composition PDF. Les méthodes brain et newpro doivent être disponibles ou être appliquées localement. Sans génération d'images, produire la spécification, les prompts, la maquette et signaler honnêtement les éléments non illustrés."
 ---
 
 # /plancha — studio de planches techniques

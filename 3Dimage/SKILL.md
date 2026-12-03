@@ -1,7 +1,8 @@
 ---
-name: 3Dimage
+name: 3dimage
 description: Generate or refine professional orthographic character turnaround references for 3D reconstruction. Use this skill whenever the user asks for a 3D reference sheet, character turnaround, front/side/back views, orthographic views, an image-to-3D reference, a game-ready silhouette sheet, or a consistent multi-view character image—even if they do not explicitly mention the skill or use the term “turnaround.”
-compatibility: Requires an image-generation or image-editing capability. If that capability is unavailable, return the finalized generation prompt instead.
+metadata:
+  compatibility: "Requires an image-generation or image-editing capability. If that capability is unavailable, return the finalized generation prompt instead."
 ---
 
 # 3Dimage

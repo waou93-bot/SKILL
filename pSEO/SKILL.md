@@ -1,5 +1,5 @@
 ---
-name: pSEO
+name: pseo
 description: >-
   Concevoir, auditer ou faire évoluer une architecture de programmatic SEO
   (pSEO) fondée sur des données structurées, des pages réellement utiles,

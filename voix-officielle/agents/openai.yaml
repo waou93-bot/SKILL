@@ -1,0 +1,4 @@
+interface:
+  display_name: "Voix officielle"
+  short_description: "Narration française V9 pour vidéos, Shorts et podcasts"
+  default_prompt: "Utilise $voix-officielle pour enregistrer ce texte en français avec la voix V9."

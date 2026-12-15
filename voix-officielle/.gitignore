@@ -1,0 +1,4 @@
+assets/*.onnx*
+assets/runtime/
+__pycache__/
+*.wav

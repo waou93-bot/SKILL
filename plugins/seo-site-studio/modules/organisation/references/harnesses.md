@@ -1,6 +1,6 @@
 # Profils de harnais par rôle
 
-Un harnais est l'ensemble formé par le contexte, le plan, les outils, les boucles de contrôle et le format de restitution. L'adapter à la tâche et au rôle ; distinguer rôle, modèle demandé et modèle réellement exécuté ; appliquer la préférence explicite ci-dessous.
+Un harnais est l'ensemble formé par le contexte, le plan, les outils, les boucles de contrôle et le format de restitution. L'adapter à la tâche et au rôle ; distinguer rôle, modèle demandé et modèle réellement exécuté ; suivre les [règles de sélection](routing.md).
 
 ## Gestion commune du contexte
 

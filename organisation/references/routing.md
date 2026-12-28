@@ -64,3 +64,9 @@ Les deux reprises expérimentales maximum concernent la récupération après é
 Garder une trace proportionnée : objectif, contraintes, versions et sources des faits, périmètre, autorisations, résultats et critères, étapes invalidées, nombre de reprises et décisions. Ne réutiliser un fait que dans sa portée et tant que sa source et ses dépendances restent valides. Une reprise ne modifie pas les règles de gouvernance.
 
 Sur un essai représentatif, relever les valeurs réellement accessibles : temps total, tokens et coût total, nombre d’agents et de reprises, réussite selon critères explicites, échecs et régressions. Marquer chaque donnée indisponible. Une comparaison exige des entrées, critères, environnement et périmètre comparables ; signaler les différences, le nombre d’essais et l’incertitude. Une simulation de scénario ne démontre ni application automatique ni économie réelle.
+
+## Coût de coordination
+
+Avant de déléguer, vérifier si le gain plausible dépasse la lecture initiale, les transmissions et l’intégration. Garder la tâche locale si les branches se bloquent mutuellement. Transmettre uniquement les entrées utiles. En cas de refus confirmé, arrêter la branche et ne jamais multiplier les appels identiques.
+
+Pour une comparaison autorisée, rejouer à entrées égales seul puis avec branches indépendantes. Chronométrer du lancement à la synthèse vérifiée. Cumuler les tokens du pilote et des branches une seule fois, cache ventilé. Signaler les données absentes. Préférer le mode le plus sobre à qualité égale, en respectant les contraintes de délai. Voir le [protocole](comparaison.md).

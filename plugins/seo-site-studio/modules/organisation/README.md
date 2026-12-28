@@ -1,6 +1,6 @@
 # Organisation
 
-Organisation V2 choisit les spécialistes selon la mission, les permissions et les capacités disponibles. Les rôles restent indépendants des modèles. À qualité égale, privilégier la solution la plus économe.
+Organisation V2.1 choisit les spécialistes selon la mission, les permissions et les capacités disponibles. Les rôles restent indépendants des modèles. À qualité égale, privilégier la solution la plus économe.
 
 ## Installer à portée utilisateur
 
@@ -28,3 +28,8 @@ Organisation reste utilisable seul. Vérifier et lire les skills réellement ins
 Les résultats consignés proviennent de l’installation Windows de référence du 16 septembre 2026 : validation de fichiers, découverte par le chargeur Codex, simulations et relance idempotente. Le changement de chemins pour publication est une adaptation documentaire ; les tests comportementaux historiques n’ont pas été rejoués pour cette copie. L’installation locale ne synchronise pas les autres ordinateurs.
 
 Documentation officielle : [skills](https://learn.chatgpt.com/docs/build-skills), [AGENTS.md](https://learn.chatgpt.com/docs/agent-configuration/agents-md).
+
+
+## Mesures locales
+
+Le [protocole comparatif](references/comparaison.md) décrit les essais contrôlés et la mesure de la coordination. Les résultats restent hors du paquet.

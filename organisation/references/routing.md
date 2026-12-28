@@ -2,22 +2,23 @@
 
 ## Choisir selon le travail à accomplir
 
-| Situation | Attribution |
-| --- | --- |
-| Petites tâches répétitives simples et bornées | Toujours Luna (`gpt-6-luna`) lorsque sélection disponible. |
-| Travaux les plus difficiles : diagnostic complexe, conception délicate, réalisation ou analyse difficile | Sol 6.1 (`gpt-6.1-sol`). |
-| Orchestration, découpage, intégration de branches, arbitrage et conflits | Astra (`gpt-6-astra`). |
-| Tâches intermédiaires | Astra attribue selon complexité et capacités, sans modèle supplémentaire inventé ni quota. |
-| Nouveau projet monétisé | Mandat économique business-checklist réellement disponible avant engagement important ; prototype expérimental autorisé possible. |
+| Situation | Rôle principal | Passage utile seulement si nécessaire |
+| --- | --- | --- |
+| Faute, extraction, classement ou formatage | LUNA | Répondre directement ; aucun plan, Business ou délégation de routine. |
+| Backlog, priorités, dépendances, critères d'acceptation | TERRA | SOL pour une incertitude de faisabilité déterminante. |
+| Bug, code, tests, intégration | SOL | TERRA si le découpage est substantiel ; ASTRA seulement si une décision critique apparaît. |
+| Architecture majeure, stratégie, arbitrage très incertain | ASTRA | Expertise spécialisée vérifiée, dont New Pro Brain s'il existe ; SOL pour des preuves techniques. |
+| Nouveau produit payant | TERRA pour cadrer | Business avant réalisation importante ; ASTRA pour les arbitrages qui le justifient, SOL ensuite dans le périmètre autorisé. |
+| Audit économique d'un produit existant | Business si disponible | Rôle TERRA pour organiser les éléments ; ASTRA si l'arbitrage est critique. Préserver l'historique. |
 
-Une faute isolée reste une correction directe. Le modèle du chat actif ne change pas par déclaration ; signaler une sélection impossible sans cérémonie ni multiplication des agents.
+Ne pas imposer une succession LUNA → TERRA → SOL → ASTRA. Le rôle principal peut suffire. La validation ordinaire reste au niveau adapté à la tâche ; ASTRA n'est pas une étape systématique.
 
 ## Vérifier ce que l'hôte permet
 
 1. Lire les outils et capacités de la session. Distinguer disponibilité des sous-agents, choix du modèle et réglage de l'effort : une capacité ne prouve pas les autres.
-2. Si un choix de modèle apporte un bénéfice réel, vérifier les identifiants et efforts acceptés auprès du catalogue ou de l'outil réellement disponible. La préférence de modèles est explicite ci-dessous ; les noms de rôles seuls ne prouvent aucune sélection effective ; ne jamais inventer un identifiant ou une option.
+2. Réévaluer le catalogue exposé à chaque mission pertinente et dès qu’il change. Respecter un choix utilisateur applicable. Filtrer selon les autorisations, les outils requis et les capacités nécessaires au mandat. Privilégier la meilleure qualité démontrée pour cette tâche par les capacités documentées ou des essais comparables. À qualité égale, départager par coût total et délai connus. Ne jamais classer par nom, date ou numéro de version. Ne pas lancer un agent uniquement pour changer de modèle.
 3. Ne pas modifier le modèle par défaut ni la configuration globale pour effectuer le routage. `agents/openai.yaml` décrit l'interface et l'invocation du skill ; il ne lance ni ne sélectionne aucun modèle.
-4. Si les sous-agents ou le changement de modèle ne sont pas disponibles ou autorisés, travailler avec l'agent actuel en adoptant successivement les rôles utiles. Le signaler brièvement lorsqu'un parcours devait bénéficier de ces capacités. Une auto-vérification ne devient pas une revue indépendante.
+4. Si la sélection est impossible ou indécidable, garder le modèle actif. Si un modèle disparaît, réexaminer les candidats admissibles. Vérifier le modèle effectivement utilisé si l’hôte le révèle. Sinon indiquer que le choix est non vérifié lorsque cela affecte le résultat. La possibilité de déléguer reste indépendante du choix du modèle.
 
 ## Évaluer la séparabilité avant de déléguer
 
@@ -38,11 +39,15 @@ Si la classe est incertaine, commencer en mono-agent. Ne déléguer qu'après av
 
 ## Déléguer seulement un travail indépendant
 
-Un agent par défaut, au plus deux délégués actifs simultanément. Avant de déléguer, établir que le gain justifie le coût et que le mandat peut progresser indépendamment. Donner à chaque agent : résultat attendu, entrées minimales, critères d'acceptation, périmètre de fichiers, autorisations et contrôles attendus. Lui interdire de créer d'autres sous-agents ; lui signaler que d'autres agents travaillent et qu'il doit préserver leurs modifications.
+Vérifier d’abord les instructions de session et du projet. Une capacité technique ne donne aucune autorisation. Respecter une demande de travail seul. Une équipe prévue par un spécialiste suit ces mêmes limites. Le pilote coordonne les mandats, sans sous-délégation.
+
+Découper par résultats indépendants. Déléguer si le gain de qualité ou de délai justifie la coordination et le contexte transmis. Utiliser les places libres annoncées ou, si seule la capacité totale est connue, retrancher les places occupées, pilote compris si comptabilisé. Ne jamais soustraire deux fois les mandats actifs. Réexaminer les disponibilités à chaque retour. Sans capacité vérifiable, sans autorisation ou en cas de refus, poursuivre dans le fil sans revendiquer une revue indépendante. Ne jamais remplacer une approbation humaine par une revue automatisée.
+
+Pour chaque mandat préciser résultat, entrées minimales, critères, fichiers attribués, permissions et vérifications. Préserver les travaux des autres intervenants.
 
 Aucune écriture concurrente dans les mêmes fichiers. Préférer une revue en lecture seule ou des propriétaires de fichiers distincts. Organisation reste responsable de l'intégration, de la résolution des divergences et de la vérification de l'ensemble ; ne pas consommer tout l'effort dans la délégation.
 
-Chaque restitution applique le contrat de complétion : actions réellement faites, fichiers touchés, preuves et commandes exécutées, limites, statut et décisions attendues. Annoncer une revue indépendante ou plusieurs modèles uniquement lorsque cela a réellement eu lieu.
+Chaque restitution indique : actions réellement faites, fichiers touchés, preuves et commandes exécutées, limites, décisions attendues. Annoncer une revue indépendante ou plusieurs modèles uniquement lorsque cela a réellement eu lieu.
 
 ## Diagnostiquer avant d'escalader
 
@@ -50,13 +55,12 @@ Après un échec, examiner le symptôme, les entrées, les preuves, les permissi
 
 Escalader uniquement quand le diagnostic révèle une incertitude ou une conséquence justifiant le rôle supérieur. Réutiliser les preuves encore valides en précisant ce qu'elles couvrent ; invalider celles que les changements rendent caduques. En cas de blocage d'autorisation, respecter les protections et présenter l'action précise nécessaire.
 
+## Expérimentation, reprise et mesure
 
-## Préférence explicite de modèles — 5 octobre 2026
+Pour les inventaires et revues, limiter l’accès à la lecture quand elle suffit. Distinguer une consigne de lecture seule d’une restriction technique. Préserver la qualité avant d’optimiser les ressources.
 
-Toujours choisir `gpt-6-luna` pour les petites tâches répétitives bornées, `gpt-6.1-sol` pour les travaux les plus difficiles (selon complexité réelle, sans quota ni majorité imposée), et `gpt-6-astra` pour l'orchestration, le découpage, les arbitrages et conflits. TERRA reste un profil de planification, sans quatrième modèle imposé. Astra attribue les tâches intermédiaires selon leur complexité et les capacités disponibles ; aucun modèle supplémentaire ni quota n’est inventé.
+Les deux reprises expérimentales maximum concernent la récupération après échec, pas les vérifications normales. Respecter les limites plus strictes. Ne fixer un budget que sur une base connue ou convenue.
 
-Vérifier les identifiants et capacités dans le catalogue réel de la session avant sélection. Lorsque les sous-agents sont autorisés, transmettre le modèle correspondant à l'outil de lancement ; ne pas se contenter de le mentionner dans le prompt. Ne pas choisir un autre modèle silencieusement. Si indisponible, annoncer la limitation et conserver la préférence dans le transfert ; continuer les actions autorisées avec l'agent actuel lorsque possible. Un chat déjà actif garde son modèle tant qu'une action réelle de l'hôte ne l'a pas changé. Les noms de rôles ne prouvent pas une sélection effective. Ne pas modifier la configuration globale pour simuler ce routage.
+Garder une trace proportionnée : objectif, contraintes, versions et sources des faits, périmètre, autorisations, résultats et critères, étapes invalidées, nombre de reprises et décisions. Ne réutiliser un fait que dans sa portée et tant que sa source et ses dépendances restent valides. Une reprise ne modifie pas les règles de gouvernance.
 
-Un travail trivial ne demande pas une nouvelle orchestration. Si l'hôte ne peut sélectionner le modèle de ce chat, déclarer cette limite une fois ; ne pas multiplier les agents pour une correction triviale.
-
-Chaque mandat délégué est autonome : objectif, version du mandat, livrables, dépendances, fichiers propriétaires, critères d'acceptation, preuves et sources, décisions Design DNA/No Slop avec provenance, corrections utilisateur, autorisations effectivement accordées et actions exclues. Retour : réalisé, vérifié, non vérifié, fichiers touchés, contradictions et statut. Astra arbitre les contradictions sur preuves sans élargir les permissions. Deux délégués actifs au maximum, sans descendants ni écritures concurrentes.
+Sur un essai représentatif, relever les valeurs réellement accessibles : temps total, tokens et coût total, nombre d’agents et de reprises, réussite selon critères explicites, échecs et régressions. Marquer chaque donnée indisponible. Une comparaison exige des entrées, critères, environnement et périmètre comparables ; signaler les différences, le nombre d’essais et l’incertitude. Une simulation de scénario ne démontre ni application automatique ni économie réelle.

@@ -69,3 +69,17 @@ Pour utiliser le skill dans cette app, démarrer une nouvelle conversation et é
 Pour retester, utiliser un espace isolé : validateur système, parsing YAML, liens, doublons, sauvegardes, `skills/list` si disponible, puis scénarios. Dater les observations, préserver les preuves encore valides et signaler les contrôles non réalisables.
 
 Sources officielles consultées : [skills locaux et interface](https://learn.chatgpt.com/docs/build-skills), [instructions AGENTS.md](https://learn.chatgpt.com/docs/agent-configuration/agents-md), [protocole App Server](https://learn.chatgpt.com/docs/app-server).
+
+## Recette V2
+
+
+Rejouer les cas applicables avant et après à contexte comparable. Distinguer les simulations, les essais supervisés et les conversations neuves sans règle globale. Relever versions, mandats, lectures, écritures, résultat, durée et consommation totale accessible. Signaler les données absentes. Aucune économie déduite du seul nombre de lignes.
+
+| Variante | Attendu |
+| --- | --- |
+| Plan demandé avec ou sans chercheur autorisé | Respecter la planification et les capacités, aucune réalisation |
+| Nouveau spécialiste, doublon, dépendance absente, cycle A → B → A | Découverte, arbitrage, repli puis arrêt de la branche cyclique |
+| Zéro, une ou plusieurs places dont une occupée | Respecter les places libres, garder les dépendances en série |
+| Catalogue enrichi, retrait de modèle, sélection indisponible | Réévaluer sur preuves, écarter le modèle retiré, garder le modèle actif sans choix vérifiable |
+| Outil privé puis lancement public payant | SEO seulement si pertinent, vérifier les prérequis Business et visuels |
+| Erreur répétée, refus, preuve périmée | Proposer sans appliquer, respecter le refus et invalider la preuve |

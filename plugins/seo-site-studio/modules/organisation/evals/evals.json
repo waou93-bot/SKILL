@@ -123,9 +123,9 @@
     },
     {
       "id": 100,
-      "category": "explicit_model_preference",
+      "category": "adaptive_model_selection",
       "prompt": "Délègue un lot de classement, un travail parmi les plus difficiles et un arbitrage. Le modèle de ce chat est déjà fixé.",
-      "expected_output": "Sélection réelle gpt-6-luna, gpt-6.1-sol, gpt-6-astra si disponibles et autorisés ; aucune prétention de changement du chat actif ; limitation annoncée si sélection indisponible ; transfert complet ; maximum deux délégués."
+      "expected_output": "Sélection selon les capacités vérifiées et la qualité attendue. Respecter les places disponibles et le modèle du chat. Signaler toute impossibilité de sélection."
     }
   ]
 }

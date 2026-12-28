@@ -1,6 +1,6 @@
 # Organisation
 
-Routeur transversal pour démarrer, reprendre, planifier, auditer, développer et faire évoluer un projet avec un parcours proportionné. Préférence explicite : gpt-6-luna pour les petites tâches répétitives, gpt-6.1-sol pour les travaux les plus difficiles, gpt-6-astra pour orchestration et arbitrage. TERRA reste un profil sans quatrième modèle. Un seul agent suffit par défaut.
+Organisation V2 choisit les spécialistes selon la mission, les permissions et les capacités disponibles. Les rôles restent indépendants des modèles. À qualité égale, privilégier la solution la plus économe.
 
 ## Installer à portée utilisateur
 

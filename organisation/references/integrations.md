@@ -46,3 +46,18 @@ Sur un projet existant, transmettre décisions passées, produit actuel, preuves
 Séparer étude documentaire, hypothèses et validation commerciale. Les issues possibles comprennent : tester une hypothèse, pivoter, lancer un pilote, avancer par étapes, arrêter la version actuelle ou chercher une information manquante. Toute décision doit citer ses preuves et limites. Un feu vert économique n'autorise ni dépense ni action externe.
 
 En l'absence de Business, marquer « disponible après installation ». Signaler qu'aucune analyse Business n'a été exécutée et qu'aucune validation commerciale n'est établie. Cadrer les inconnues et collecter les éléments autorisés ; ne pas engager une réalisation importante en prétendant que cette étape est remplie. Présenter le choix utile à l'utilisateur si son absence bloque la suite. Ne pas installer Business de sa propre initiative.
+
+## Règles opérationnelles V2
+
+1. Sur une reprise, chercher le `09_HANDOFF.json` du projet dans ses documents existants. Contrôler le projet, la date, le périmètre, les preuves citées et les changements matériels depuis la décision. Conserver `entrypoint` et `business_run_id`.
+2. Un fichier avec `is_template: true` est un modèle vierge, même si `decision` a une valeur par défaut. Si le retour est absent, incohérent ou périmé, identifier la décision manquante et reprendre le cadrage Business pertinent. Continuer les actions indépendantes déjà autorisées.
+3. Pour un retour applicable, lire `decision`, `recommended_scope`, les plafonds proposés et `user_authorization`. Avec `TESTER`, transmettre au spécialiste de l’étape suivante uniquement l’expérience délimitée que l’utilisateur a autorisée. Une décision de pilote ou de réalisation progressive conserve ses propres limites. Ne pas convertir un plafond proposé en budget approuvé.
+4. Réutiliser les preuves économiques encore valides. Une étude documentaire seule ne suffit pas à prouver la demande commerciale. Si le skill Business est introuvable, le signaler et poursuivre le cadrage autorisé.
+
+## Passage vers New Site
+
+Pour un site vitrine, une landing page ou un portfolio, vérifier le but et la conversion attendue. Transmettre les contraintes de délégation selon [le routage commun](routing.md). Partager le cadrage avant les travaux indépendants de marketing, UX et direction UI. Intégrer avant la recette et attribuer les résultats à leurs exécutants réels.
+
+## Arbitrage des dépendances
+
+Pour un lancement public monétisé, réutiliser les décisions Business valides avant les choix qui en dépendent. Appliquer Design DNA aux décisions visuelles et SEO aux enjeux de recherche. Une correction textuelle seule reste directe. Pour un outil privé sans recherche publique, omettre SEO. Si deux spécialistes se recouvrent, préférer celui demandé puis celui qui couvre précisément le livrable. Ne poser une question que si le choix restant change substantiellement le résultat. En cas de dépendance absente, indiquer le contrôle manquant et poursuivre les parties autorisées.

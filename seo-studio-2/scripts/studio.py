@@ -156,6 +156,41 @@ def review_snapshot(project: Path) -> dict:
             'warning':'Instantané technique uniquement : aucune revue ni approbation effectuée par cette commande.'}
 
 
+def package_identity(folder):
+    """Fingerprint operational files only. Incomplete inventories cannot prove equality."""
+    signature = {}
+    def fail(error):
+        raise error
+    for parent, dirs, names in os.walk(folder, followlinks=False, onerror=fail):
+        dirs[:] = sorted(d for d in dirs if d not in SKIP_DIRS and not d.startswith('.'))
+        for name in dirs + sorted(names):
+            path = Path(parent) / name
+            if path.is_symlink() or getattr(path, 'is_junction', lambda: False)():
+                raise ValueError('Lien non suivi')
+            if name in dirs or name.startswith('.') or '.bak' in name or name.endswith(('.pyc', '~')):
+                continue
+            if not path.is_file():
+                raise ValueError('Entrée non régulière')
+            data = path.read_bytes()
+            if path.suffix.lower() in {'.md','.py','.cjs','.mjs','.js','.ts','.json','.yaml','.yml','.txt','.html','.css','.ps1','.sh','.toml'}:
+                data = data.replace(b'\r\n', b'\n')
+            signature[path.relative_to(folder).as_posix()] = hashlib.sha256(data).hexdigest()
+    if not any(k.lower() == 'skill.md' for k in signature):
+        raise ValueError('Skill absent')
+    return hashlib.sha256(json.dumps(signature, sort_keys=True).encode()).hexdigest()
+
+
+def compare_copies(entries):
+    paths = [e['path'] for e in entries]
+    result = {'paths': paths, 'entry_bytes_identical': len({e['sha256'] for e in entries}) == 1}
+    try:
+        hashes = [package_identity(Path(name).parent) for name in paths]
+        result.update(identical=len(set(hashes)) == 1, package_sha256=hashes, complete=True)
+    except (OSError, ValueError):
+        result.update(identical=False, complete=False)
+    return result
+
+
 def inventory(roots: list[Path]) -> dict:
     entries, skipped, seen = [], [], set()
     inspected = 0
@@ -213,7 +248,7 @@ def inventory(roots: list[Path]) -> dict:
         groups[entry['name'].lower()].append(entry)
     return {'generated_at': datetime.now(timezone.utc).isoformat(), 'read_only': True,
             'host_discovery_verified': False, 'entries': entries,
-            'duplicates': {n: {'paths':[e['path'] for e in es], 'identical':len({e['sha256'] for e in es}) == 1}
+            'duplicates': {n: compare_copies(es)
                            for n, es in groups.items() if len(es) > 1},
             'skipped': skipped, 'coverage_complete_for_requested_roots': not skipped,
             'warning': 'Inventaire de fichiers, pas preuve de chargement par l’hôte. Lire les instructions réelles. persona n’est pas automatiquement /personna.'}
@@ -349,8 +384,13 @@ def validate_project(project: Path, stage: str = 'draft', site_root: Path | None
             errors.append(f"preuve {evidence['id']}: {exc}")
 
     runtime = state['runtime']
-    if runtime['max_active_delegates'] > 2 or runtime['executed_depth'] > 1:
-        errors.append('Exécution : deux délégués maximum, aucun descendant')
+    if runtime['executed_depth'] > 1:
+        errors.append('Exécution : aucun descendant')
+    if 'authorized_capacity' in runtime:
+        if runtime['max_active_delegates'] > runtime['authorized_capacity']:
+            errors.append('Exécution : capacité autorisée dépassée')
+    elif runtime['mode'] == 'DELEGATED':
+        warnings.append('Historique sans capacité vérifiable : contrôler les autorisations de session')
     if runtime['mode'] == 'SEQUENTIAL_PROFILES' and (runtime['max_active_delegates'] or runtime['executed_depth']):
         errors.append('Mode séquentiel incohérent avec une délégation déclarée')
     if runtime['mode'] == 'DELEGATED' and (not runtime['delegation_available'] or runtime['max_active_delegates'] < 1 or runtime['executed_depth'] != 1):

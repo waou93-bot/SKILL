@@ -1,0 +1,9 @@
+## Relier mesure organique et Analytics
+
+Pour un site réel autorisé, charger Analytics et sa [procédure GA4–Search Console](../../analytics/references/search-console-link.md). Lire les liens existants avant création ; vérifier le couple propriété GSC/flux web GA4, sa portée effective et les rôles Éditeur GA4/propriétaire vérifié GSC. Réutiliser le lien exact. Une mauvaise association ou une limite occupée ne permet pas de supprimer/recréer sans mandat adapté. Sans site/propriété ciblés, produire la préparation uniquement ; sans accès, noter le rôle et l’intervention manquants sans bloquer les autres démarches.
+
+Vérifier et consigner séparément lien configuré, collection publiée, rapports accessibles et données disponibles ; observer une période éligible et tenir compte du délai documenté. Préserver consentement et choix de collecte ; une liaison n’autorise pas de nouveau tag. Ne jamais assimiler clics GSC à sessions GA4, réception de sitemap à indexation, ou configuration réussie à collecte observée. Après résultat d’écriture inconnu, rechercher le lien avant réessai.
+
+## Optimiser la visibilité après déploiement
+
+Appliquer [la boucle d’optimisation de recherche](../references/search-optimization.md) sur les données réelles du site : indexabilité/exploration, requêtes/pages GSC et Bing accessibles, engagement/événements clés GA4 consent-aware, visibilité IA observée avec limites. Comparer périodes/filtres/volumes et saisonnalité ; prioriser intentions, catalogue, maillage, métadonnées et performance démontrés. Réutiliser SEO méthodologie, SEO contenu et IA sans récursion, production massive ni promesse de classement. Sans données : baseline et attente documentées. Séparer recommandations, corrections locales autorisées, publication et écritures de comptes ; consigner historique, preuves, hypothèses et réévaluation sans automation implicite.

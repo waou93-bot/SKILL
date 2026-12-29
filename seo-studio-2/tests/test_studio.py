@@ -143,7 +143,8 @@ class ContractTests(unittest.TestCase):
         self.blocked('preuve de formation')
     def test_three_delegates(self):
         self.state['runtime']['max_active_delegates']=3
-        self.blocked('deux délégués')
+        self.state['runtime']['authorized_capacity']=2
+        self.blocked('capacité autorisée dépassée')
     def test_recursive_delegate(self):
         self.state['runtime']['executed_depth']=2
         self.blocked('aucun descendant')

@@ -8,6 +8,9 @@ metadata:
 
 # AI SEO — acquisition, citations et recommandations
 
+Pour les campagnes, panels et conversions, piloter la mesure. Pour un diagnostic ponctuel de présence, préférer geo si disponible et non déjà actif, sauf demande explicite. Réutiliser les contrôles d’accès, URL, dates et observations. Ne pas relancer le coordinateur.
+
+
 Développer un canal d'acquisition utile, pas un score GEO décoratif. Rendre l'offre découvrable, compréhensible, vérifiable et utilisable par les humains et les agents, puis mesurer les observations et les conversions disponibles. Aucune promesse de recommandation, de classement ou d'entraînement d'un modèle.
 
 ## Démarrage proportionné

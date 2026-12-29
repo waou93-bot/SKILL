@@ -22,3 +22,12 @@ Sources officielles vérifiées le 2026-10-04; revérifier à l'exécution:
 ## Opportunités issues des citations IA
 
 Si le programme vise les réponses IA, consulter ai-seo et son protocole de cartographie lorsque disponible. Relier les questions de décision aux sources citées, à leur type et aux affirmations soutenues. Ajouter au brief les lacunes de preuve et un pack réutilisable : conclusion, méthode, limites et visuel pertinent. Conserver ces observations dans les preuves existantes sans modifier les schémas. Prioriser les sources pertinentes récurrentes plutôt qu’un quota de liens ou de pages. Vérifier accès et mesure dès le départ ; aucune prise de contact implicite. Les études de corrélation ne garantissent pas un gain causal.
+
+## Architecture et intentions
+Avant de prioriser ou de créer un calendrier, relier chaque groupe de requêtes à une destination canonique du site et à un objectif business. L'intention décrit le besoin à satisfaire; un cluster de mots-clés ne justifie pas à lui seul une nouvelle URL.
+
+Pour chaque opportunité, vérifier les pages existantes, leur intention, leur canonical observé ou déclaré, leur rôle dans le parcours et leurs liens internes. Décider `update` si une page couvre déjà le besoin, `merge` si plusieurs pages se concurrencent sur la même intention, `create` seulement si une intention ou un besoin distinct est démontré, et `investigate` si les preuves ne permettent pas de trancher. Une demande ou un volume non mesuré reste explicitement une hypothèse.
+
+Pour toute page planifiée, consigner dans les contrats existants: l'intention et `existing_url`/`recommended_action` dans KeywordOpportunity; `target_url`, `action`, `intent` et `internal_links` dans ContentBrief; le hub ou la page pilier avec `pillar_url` dans EditorialCalendar. Utiliser `evidence`, `assumptions`, `missing_data` et `next_action` pour expliquer la décision et son niveau de confiance. Ne pas ajouter de propriétés hors schéma.
+
+Chaque nouvelle page doit avoir un angle et une valeur propres, une place explicite dans la hiérarchie (hub, parent ou page fille), des liens entrants et sortants utiles, et un parcours de conversion cohérent avec l'offre. Vérifier si les résultats de recherche et les besoins observés justifient des pages séparées avant de séparer des intentions proches. Écarter les pages facettes, les variantes et les duels sans valeur distincte; éviter pages orphelines, maillage artificiel et duplication de gabarit.

@@ -5,7 +5,7 @@ description: >-
   sourcée et contrôlée : positionnement, Design DNA, architecture, maillage, contenus,
   guides, comparatifs, fan-out, partenaires, développement, recherche interne, recette et publication autorisée.
   Sans framework d’agents externe ni outil payant obligatoire ; conserver le vrai /personna.
-  Coordonner Brain, Organisation, No Slop, tous les skills SEO découverts et /personna.
+  Coordonner Brain, Organisation, No Slop, les spécialistes SEO pertinents et /personna.
   Imposer réflexion structurée, deep research LinkedIn/Reddit des compétences métier,
   personas sectoriels et itérations avec de vrais sous-agents créés pour cette mission.
   Astra arbitre les désaccords. Ne pas déclencher ce parcours complet pour une retouche,
@@ -50,7 +50,7 @@ correction ou signaler un blocage réel ; ne pas déclarer le site terminé.
 
 ## Méthode et processus pilotés par Organisation
 
-Charger le vrai `organisation` au démarrage et lui faire établir un parcours
+Réutiliser Organisation si actif, sinon le charger. Établir un parcours
 pas à pas adapté au projet, du cadrage à la livraison autorisée.
 Lire [le processus de bout en bout](references/25-process-organisation.md).
 Écrire la méthode dans `00_REFLEXION.md` : pour chaque étape, entrées, action,
@@ -67,16 +67,18 @@ Les six phases affiliation et leurs validations humaines restent obligatoires.
    ne pas réinitialiser un projet, créer une source de vérité concurrente ou remplacer
    une décision validée sans changement autorisé et tracé.
 3. Charger les vrais skills avant usage. Appliquer Brain et Organisation, lire No Slop,
-   Design DNA et leurs références pertinentes. Inventorier **tous les skills dont
-   l'identifiant contient SEO**, et les candidats dont la description le mentionne.
-   Dédupliquer, lire, attribuer un rôle et justifier les exclusions ; ne pas figer la
-   découverte aux cinq skills du benchmark. Exclure ce routeur de son propre rappel.
+   Design DNA et leurs références pertinentes. Filtrer le catalogue par livrable et charger les seuls
+   spécialistes nécessaires. Conserver les contrôles requis du parcours strict.
+   En mode strict, classer chaque entrée découverte et documenter la provenance et le motif des exclusions. Examiner les doublons avant usage. Ne relancer aucun coordinateur actif.
 4. Charger le vrai `/personna` avant la formation des agents. Une fiche rédigée par
    SEO STUDIO 2 n'est pas son exécution. S'il manque, préparer ses entrées, poursuivre
    le travail indépendant en provisoire, mais bloquer le statut de formation et le
    transfert strict. Ne pas fabriquer un autre skill portant son nom.
 5. Organisation garde la coordination. Astra reste l'arbitre global des désaccords.
-   Deux délégués actifs maximum, aucun descendant exécutant, un écrivain par fichier.
+   Respecter la capacité autorisée de la session, un écrivain par fichier et aucun descendant.
+   Avant délégation, consigner le nombre de places autorisées pour cette mission dans
+   runtime.authorized_capacity et le pic observé dans runtime.max_active_delegates.
+   Sans capacité vérifiée, rester séquentiel. Les anciens états sans ce champ restent lisibles.
    En mode lite, un délégué critique réel suffit ; les exigences et preuves restent conservées.
    Une hiérarchie métier à plusieurs niveaux n'autorise pas une délégation récursive.
 6. Ne jamais inventer outil disponible, modèle sélectionné, agent indépendant, test,
@@ -309,7 +311,7 @@ utilisateur du design et ne pas franchir une porte sans ses preuves.
 Les profils prennent leurs compétences dans une deep research propre au secteur
 sur LinkedIn et Reddit. Appliquer le vrai `/personna`, adapter les responsabilités
 au milieu du site, puis transmettre ces profils aux vrais sous-agents. Au moins
-deux agents distincts en full, un critique en lite ; deux actifs maximum. Les rôles
+deux agents distincts en full, un critique en lite ; par vagues si nécessaire. Les rôles
 du catalogue servent au découpage, pas à imposer vingt-deux agents génériques.
 Une recherche incomplète ou une délégation indisponible laisse le dossier provisoire.
 

@@ -18,3 +18,12 @@ Stocker source_url, target_url, contexte, pertinence, anchor_text, rel_attribute
 Sources officielles vérifiées le 2026-10-04; revérifier à l'exécution:
 - https://developers.google.com/search/docs/essentials/spam-policies
 - https://developers.google.com/search/docs/crawling-indexing/qualify-outbound-links
+
+## Architecture et intentions
+Avant de prioriser ou de créer un calendrier, relier chaque groupe de requêtes à une destination canonique du site et à un objectif business. L'intention décrit le besoin à satisfaire; un cluster de mots-clés ne justifie pas à lui seul une nouvelle URL.
+
+Pour chaque opportunité, vérifier les pages existantes, leur intention, leur canonical observé ou déclaré, leur rôle dans le parcours et leurs liens internes. Décider `update` si une page couvre déjà le besoin, `merge` si plusieurs pages se concurrencent sur la même intention, `create` seulement si une intention ou un besoin distinct est démontré, et `investigate` si les preuves ne permettent pas de trancher. Une demande ou un volume non mesuré reste explicitement une hypothèse.
+
+Pour toute page planifiée, consigner dans les contrats existants: l'intention et `existing_url`/`recommended_action` dans KeywordOpportunity; `target_url`, `action`, `intent` et `internal_links` dans ContentBrief; le hub ou la page pilier avec `pillar_url` dans EditorialCalendar. Utiliser `evidence`, `assumptions`, `missing_data` et `next_action` pour expliquer la décision et son niveau de confiance. Ne pas ajouter de propriétés hors schéma.
+
+Chaque nouvelle page doit avoir un angle et une valeur propres, une place explicite dans la hiérarchie (hub, parent ou page fille), des liens entrants et sortants utiles, et un parcours de conversion cohérent avec l'offre. Vérifier si les résultats de recherche et les besoins observés justifient des pages séparées avant de séparer des intentions proches. Écarter les pages facettes, les variantes et les duels sans valeur distincte; éviter pages orphelines, maillage artificiel et duplication de gabarit.

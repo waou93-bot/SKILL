@@ -262,8 +262,8 @@ def validate_workflow(project, state, strict, *, load, shape, safe_path, digest,
     active = 0
     for _, delta in sorted(events):
         active += delta
-        if active > 2:
-            errors.append('Sous-agents : plus de deux actifs simultanément')
+        if active > state['runtime']['max_active_delegates']:
+            errors.append('Sous-agents : pic déclaré dépassé')
 
     iterations = workflow['iterations']
     latest = {}

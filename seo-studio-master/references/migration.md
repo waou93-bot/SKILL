@@ -1,0 +1,8 @@
+# Migration et compatibilité
+
+1. Repérer les installations canoniques, versions, fichiers, tests, dépendances et projets concernés. Lire effectivement les instructions pertinentes et identifier les fonctionnalités et contrats critiques. Les fichiers non lus et tests non exécutés restent explicitement inconnus.
+2. Documenter pour chaque capacité : existant, limite, décision de réutilisation, changement, priorité, dépendances et test d'acceptation. Éviter de réécrire un composant qui remplit déjà le besoin.
+3. Concevoir les tranches : compatibilité et gouvernance, contrats de données, recherche IA et preuves, gates et tests ; puis SERP, contenu, architecture et technique ; ensuite mesure GEO, affiliation, pSEO et reporting. Adapter l'ordre aux dépendances réelles et à la valeur.
+4. Préparer sauvegarde et retour arrière avant toute modification de l'installation. Préserver Studio 2 jusqu'à validation des contrats et tests ; le maintien des fichiers ne prouve pas le fonctionnement des workflows. Ne pas installer, désactiver ou remplacer un skill sous prétexte qu'une nouvelle version existe.
+5. Vérifier le comportement réellement modifié et les cas négatifs : entrées invalides, preuves absentes, fournisseurs manquants, statuts observés/inférés, permissions, injection et non-régression. Tests de schéma et fixtures ne prouvent ni sources authentiques ni performance réelle.
+6. Produire un rapport avec fichiers et changements réels, commandes utilisables, tests et limites, compatibilité démontrée ou non, ainsi qu'un backlog résiduel. Ne pas déclarer la migration complète si les critères convenus restent non satisfaits.

@@ -8,6 +8,9 @@ metadata:
 
 # Repasse sémantique SEO
 
+Avant une fusion, tester un contre-exemple de pages au vocabulaire proche mais aux intentions distinctes. Conserver les deux si elles rendent des services différents. Transmettre les pistes chiffrées à seo-opportunity-loop sans relancer le parcours.
+
+
 Améliorer l'utilité, la clarté et la cohérence entre pages existantes, sans quotas de mots-clés, liens ou pages et sans promesse de classement. La sémantique désigne ici besoins, notions, réponses et relations entre pages ; elle ne se réduit pas au balisage HTML. Utiliser uniquement des outils gratuits, sans abonnement ni API payante. Aucun service externe ni téléchargement de modèle n'est requis par le script inclus ; ne pas transmettre de contenu privé à un fournisseur sans autorisation.
 
 ## Cadrage et données

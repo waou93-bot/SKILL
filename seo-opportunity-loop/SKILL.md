@@ -5,6 +5,9 @@ description: "Transformer les données Search Console en améliorations SEO prio
 
 # SEO Opportunity Loop
 
+Sans export ou accès Search Console, identifier les données manquantes et rendre des hypothèses vérifiables. Ne pas annoncer de gain mesuré. Comparer les périodes à périmètre constant et définir une condition de réexamen.
+
+
 Exécuter à la demande la boucle observer → choisir → modifier → mesurer. Livrer des actions fondées sur les données et des changements concrets dans le périmètre autorisé. Aucun classement ou gain garanti.
 
 ## Observer

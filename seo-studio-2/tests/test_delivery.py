@@ -159,7 +159,7 @@ class DeliveryTests(unittest.TestCase):
         self.c.prepare_build();p=self.c.site/"guide/index.html";write(p,p.read_text(encoding="utf-8").replace("Question guide","Incorrect"))
         with self.assertRaisesRegex(ValueError,"H1"):d.page_checks(self.c.project,self.c.state,self.c.plan,self.c.site,["guide"])
     def test_unchanged_demo_is_rejected(self):
-        self.c.prepare_build();write(self.c.site/"index.html",(studio.ROOT/"seo-site-preproduction/assets/template-demo/index.html").read_bytes())
+        self.c.prepare_build();write(self.c.site/"index.html",(d.companion_root()/"assets/template-demo/index.html").read_bytes())
         with self.assertRaisesRegex(ValueError,"Démo"):d.page_checks(self.c.project,self.c.state,self.c.plan,self.c.site,["home"])
     def test_editorial_answer_must_be_in_real_page(self):
         self.c.prepare_build();self.c.plan["pages"][0]["editorial"]["answer"]="Not actually written"

@@ -31,8 +31,8 @@ Pour une nouvelle mission complète en full, créer au moins deux sous-agents di
 un critique réel suffit en lite. Former les seuls rôles intervenants et conserver
 les mêmes exigences et cycles. En full, créer les deux agents
 pour cette occasion, avec les profils métier sourcés et calibrés du site.
-Le seul orchestrateur lance tous les délégués **directement**, deux au maximum à la
-fois. Les responsables métier ne lancent pas leurs propres descendants : ils rendent
+Le seul orchestrateur lance tous les délégués **directement**, dans la capacité
+autorisée et disponible. Les responsables métier ne lancent pas leurs propres descendants : ils rendent
 des demandes de tâches à l'orchestrateur. La profondeur exécutée vaut 1. Une personne
 logique peut porter plusieurs sous-rôles successivement selon le budget et les risques.
 

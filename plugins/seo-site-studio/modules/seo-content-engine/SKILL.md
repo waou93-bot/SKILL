@@ -5,6 +5,20 @@ description: Orchestrer une automatisation SEO à grande échelle pour un ou plu
 
 # SEO Content Engine
 
+Avant le calendrier, lire [Architecture et intentions](references/strategy.md) et vérifier les URL existantes.
+
+
+## Publication et responsabilités
+
+Pour chaque écriture, identifier une seule personne ou un seul outil responsable, la cible, la version, le mode et la portée de l’accord existant. Un audit seul reste en lecture seule. Déployer un site n’autorise pas à publier ses brouillons, à envoyer une notification d’indexation ou à modifier les comptes de mesure.
+
+- Une réserve éditoriale ou un titre perfectible ne bloque pas une publication demandée et autorisée. Signaler le risque et la page concernée.
+- Pour chaque contenu géré par Content Engine, respecter son contrat. En mode `draft`, garder le brouillon. En mode `review`, vérifier que la version correspond à celle autorisée. En mode `automatic`, vérifier configuration et périmètre. Un défaut bloquant du contrat suspend ce contenu uniquement. Poursuivre les autres opérations autorisées si elles sont séparables.
+- Si l’action est hors périmètre, indissociable d’un contenu exclu ou matériellement impossible, identifier l’obstacle et préparer la suite. Après une réponse incertaine, vérifier l’état réel avant toute nouvelle écriture. Distinguer déploiement, publication CMS et vérification.
+<!-- FIN_CONTRAT_PUBLICATION -->
+
+
+
 Reproduire le parcours fonctionnel décrit par l'utilisateur comme AutoSEO, sans prétendre connaître son algorithme propriétaire. Aucun classement, trafic ou citation IA garanti.
 
 ## Démarrage

@@ -1,4 +1,6 @@
-# Pied de page et pages de confiance — template SEO Studio 3
+# Pied de page et pages de confiance
+
+Lire la [référence de seo-footer](../../seo-footer/references/footer-et-pages-de-confiance.md) si disponible. La copie ci-dessous sert uniquement au repli. Conserver la politique de liens sortants de Studio 3.
 
 ## Objectif
 

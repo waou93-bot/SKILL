@@ -1,0 +1,4 @@
+interface:
+  display_name: "SEO Studio Master"
+  short_description: "Coordonner les missions SEO et GEO"
+  default_prompt: "Utilise $seo-studio-master pour cadrer et exécuter cette mission de visibilité organique avec des preuves et des limites explicites."

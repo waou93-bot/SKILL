@@ -1,0 +1,7 @@
+# Import expérimental d'observations IA
+
+Exécuter avec Python 3.10+ : `python scripts/ai_import.py ENTREE.json --output SORTIE.json`. Le chemin de sortie doit être différent de l'entrée et ne pas exister. Aucun accès réseau. Code 0 : toutes les lignes portent `observed`, une source et une date non vides ; 2 : gate BLOCKED ; 1 : erreur d'entrée ou d'écriture. Une liste vide est bloquée.
+
+Format minimal : `{"schema_version":"1.0","observations":[{"prompt":"Question","status":"inferred","citations":[]}]}`. Statuts acceptés : observed, inferred, synthetic, unavailable, not_tested, estimated. `observed` exige aussi `source` et `observed_at`. `citations` est une liste facultative d'URL HTTP(S). Les paramètres utm_ et fragments sont retirés et les URL identiques dédupliquées. Les autres paramètres restent présents : ne jamais importer d'URL contenant jeton, identifiant privé ou autre donnée sensible. Seuls les champs documentés sont conservés. Empreinte SHA-256 de l'entrée ajoutée au résultat.
+
+Le contrôle ne vérifie pas la date, la vérité de la source ou sa consultation, l'existence de l'URL, les citations textuelles, les données personnelles, la qualité des observations ni les autorisations. Il ne traite pas les HAR et n'extrait aucune requête IA cachée. Aucun fournisseur ni schéma de données complet n'est implémenté. Ne pas assimiler PASS à une preuve validée. Tests : `python -m unittest discover -s scripts -p "test_*.py" -v`.

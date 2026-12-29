@@ -28,8 +28,8 @@ Après la recherche métier et avant toute délégation métier, appliquer
 Créer au moins deux sous-agents distincts en full, un critique réel en lite.
 Les quatre étapes de réflexion et R01–R28 restent conservées. Parcours full :
 un contributeur métier et un critique métier. Ils peuvent couvrir plusieurs rôles
-successifs ; ne pas lancer un agent par ligne du catalogue. Deux délégués actifs
-maximum, aucun descendant, un rédacteur par fichier.
+successifs ; ne pas lancer un agent par ligne du catalogue. Capacité de session
+partagée, aucun descendant, un rédacteur par fichier.
 
 Transmettre au lancement le **contenu réel du profil** ou un chemin lisible avec
 consigne explicite de lecture, sa version/empreinte, les compétences sourcées, le

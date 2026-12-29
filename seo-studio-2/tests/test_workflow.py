@@ -203,7 +203,7 @@ class WorkflowTests(unittest.TestCase):
         d = copy.deepcopy(self.wf['delegates'][0])
         d.update(id='third', spawn_evidence_id='runtime')
         self.wf['delegates'].append(d)
-        self.blocked('plus de deux actifs')
+        self.blocked('pic déclaré dépassé')
 
     def test_duplicate_spawn_proof(self):
         self.wf['delegates'][1]['spawn_evidence_id'] = self.wf['delegates'][0]['spawn_evidence_id']

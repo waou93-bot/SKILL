@@ -8,6 +8,9 @@ metadata:
 
 # AI SEO — acquisition, citations et recommandations
 
+Pour les campagnes, panels et conversions, piloter la mesure. Pour un diagnostic ponctuel de présence, préférer geo si disponible et non déjà actif, sauf demande explicite. Réutiliser les contrôles d’accès, URL, dates et observations. Ne pas relancer le coordinateur.
+
+
 <!-- GOOGLE_STARTER_GUIDE:BEGIN -->
 ## Socle Google Search Central
 

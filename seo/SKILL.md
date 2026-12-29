@@ -14,6 +14,9 @@ description: >-
 
 # SEO — Benchmark, stratégie & croissance organique
 
+Lire [le routage ciblé](references/orientation.md) si plusieurs spécialistes se recouvrent. Conserver les décisions et preuves encore valides. Une intervention ciblée ne déclenche pas la méthode complète.
+
+
 Version 1.3 · 5 octobre 2026 · Langue par défaut : français.
 
 ## Mission

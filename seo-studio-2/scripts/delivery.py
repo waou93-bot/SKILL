@@ -415,6 +415,12 @@ def feature_plan(project, state, plan, cases_required=True):
                     raise ValueError("Action interaction non reconnue")
     return active
 
+def companion_root():
+    s = api()
+    bundled = s.ROOT / "seo-site-preproduction"
+    return bundled if bundled.exists() else s.ROOT.parent / "seo-site-preproduction"
+
+
 def context(project, state, plan, phase, site_root, source_root):
     s = api()
     docs = {}
@@ -448,8 +454,7 @@ def context(project, state, plan, phase, site_root, source_root):
     if phase == "audit":
         from volume import volume_inputs
         payload["volume"] = volume_inputs(project,state,plan)
-        companion = s.ROOT/"seo-site-preproduction"
-        if not companion.exists(): companion=s.ROOT.parent/"seo-site-preproduction"
+        companion = companion_root()
         names=("SKILL.md","assets/template-demo/TEMPLATE_RULES.md","references/preproduction-map.md")
         payload["template"]={name:s.digest(s.safe_path(companion,name,True)) for name in names}
         payload["baseline"] = plan.get("baseline", [])

@@ -1,6 +1,6 @@
 {
   "hierarchy": "METIER_UNIQUEMENT",
-  "max_active_delegates": 2,
+  "capacity_source": "runtime.authorized_capacity",
   "max_execution_depth": 1,
   "no_recursive_delegation": true,
   "training_required": "canonical /personna",

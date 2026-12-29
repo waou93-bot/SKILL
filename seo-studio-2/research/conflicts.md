@@ -6,7 +6,7 @@ Les règles suivantes sont proposées au contrat SEO STUDIO 2 et à ses futurs a
 
 | Sujet | Tension observée | Résolution du contrat |
 |---|---|---|
-| Hiérarchie d'agents | la demande veut des sous-agents ; Organisation interdit les descendants exécutants | hiérarchie métier, exécution aplatie à deux délégués directs maximum |
+| Hiérarchie d'agents | la demande veut des sous-agents ; Organisation interdit les descendants exécutants | hiérarchie métier, délégation directe dans la capacité autorisée |
 | /personna manquant | formation exigée, dépendance non localisée | préparer les entrées ; aucune formation fictive ; transfert strict bloqué |
 | Titres/meta | seo-audit fournit des fourchettes fixes | conventions d'édition et contrôle de rendu, pas obligations Google ; S02/S03 |
 | FAQ | les anciennes pratiques promettent des résultats enrichis | FAQ utile au lecteur, aucune promesse de rich result ; S10 actualisé en 2026 |

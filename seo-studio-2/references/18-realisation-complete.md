@@ -13,7 +13,7 @@ Le Studio coordonne lui-même avec les outils de l'hôte. Aucun moteur GSD/BMad/
 framework d'agents externe, abonnement, compte cloud ou API payante n'est un prérequis.
 Conserver Organisation et les skills locaux déjà intégrés ; ne pas modifier personna
 ni substituer sa formation. Utiliser de vrais sous-agents de l'hôte lorsqu'ils sont
-disponibles, deux délégués maximum, sans descendants, un écrivain par fichier.
+disponibles et autorisés, dans les places libres, sans descendants, un écrivain par fichier.
 Sans capacité disponible, poursuivre en SEQUENTIAL_PROFILES avec revues honnêtement
 déclarées ; ne pas certifier une indépendance ou un transfert strict inexistant.
 
